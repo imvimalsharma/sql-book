@@ -1,0 +1,501 @@
+product_id,product_name,category,brand,unit_cost,unit_price,stock_qty
+1,Nova Headphones Ultra 1,Electronics,Nova,18.34,37.1,158
+2,CoreTech Smart Plug Max 2,Home,CoreTech,103.53,243.78,421
+3,Lumina Smart Plug Air 3,Home,Lumina,32.74,54.89,17
+4,Velo DAC Amp Mini 4,Audio,Velo,37.75,65.64,223
+5,CoreTech Headset Ultra 5,Audio,CoreTech,140.94,307.8,400
+6,Nova Wrist Rest Pro 6,Accessories,Nova,89.48,163.89,476
+7,Orbit Monitor Air 7,Electronics,Orbit,203.2,426.12,125
+8,Nova Smart Plug Studio 8,Home,Nova,73.62,130.95,325
+9,Kinetix Desk Mat Ultra 9,Office,Kinetix,161.13,241.34,94
+10,Nova SSD Drive Ultra 10,Electronics,Nova,104.14,219.42,57
+11,Lumina Earbuds Lite 11,Audio,Lumina,146.89,205.77,176
+12,Velo Screen Cleaner Lite 12,Accessories,Velo,133.93,198.0,442
+13,Orbit Coffee Mug Plus 13,Home,Orbit,106.65,210.19,344
+14,Apex Water Bottle Pro 14,Home,Apex,209.26,441.4,244
+15,Nova Smart Plug Studio 15,Home,Nova,78.68,179.3,141
+16,Apex Air Purifier Plus 16,Home,Apex,43.11,67.4,70
+17,Lumina Headset Studio 17,Audio,Lumina,150.79,207.69,135
+18,Kinetix Charger Air 18,Electronics,Kinetix,186.89,439.09,76
+19,Strata Screen Cleaner Mini 19,Accessories,Strata,13.65,19.49,93
+20,CoreTech Headset Studio 20,Audio,CoreTech,101.67,150.2,343
+21,Lumina Earbuds Max 21,Audio,Lumina,196.88,312.06,66
+22,Nova Whiteboard Lite 22,Office,Nova,166.17,308.88,23
+23,Velo Mouse Mini 23,Electronics,Velo,218.24,494.37,271
+24,Lumina Wrist Rest Max 24,Accessories,Lumina,119.25,253.36,143
+25,Velo Coffee Mug Pro 25,Home,Velo,146.9,303.26,227
+26,Kinetix Thermostat Plus 26,Home,Kinetix,70.03,101.65,69
+27,CoreTech Earbuds Pro 27,Audio,CoreTech,208.72,346.75,104
+28,CoreTech Laptop Sleeve Pro 28,Accessories,CoreTech,83.76,150.78,220
+29,Orbit DAC Amp Mini 29,Audio,Orbit,163.78,232.49,345
+30,Apex DAC Amp Studio 30,Audio,Apex,91.68,143.43,207
+31,CoreTech DAC Amp Lite 31,Audio,CoreTech,125.79,201.84,270
+32,Strata Desk Mat Studio 32,Office,Strata,159.75,223.07,260
+33,Lumina Charger Mini 33,Electronics,Lumina,114.42,215.43,134
+34,Zenith Soundbar Studio 34,Audio,Zenith,200.02,412.2,139
+35,Pulse Laptop Sleeve Studio 35,Accessories,Pulse,95.15,126.59,212
+36,Lumina USB-C Hub Plus 36,Electronics,Lumina,144.12,259.89,16
+37,Strata Wrist Rest Studio 37,Accessories,Strata,78.61,168.98,342
+38,Orbit Adapter Max 38,Accessories,Orbit,92.75,195.72,307
+39,Zenith Stand Lite 39,Office,Zenith,99.61,217.88,153
+40,Velo Coffee Mug Lite 40,Home,Velo,32.05,56.58,186
+41,Orbit Webcam Lite 41,Electronics,Orbit,24.72,54.23,164
+42,Orbit LED Strip Lite 42,Home,Orbit,148.51,226.75,325
+43,Kinetix Air Purifier Plus 43,Home,Kinetix,145.94,242.98,379
+44,Kinetix Stand Air 44,Office,Kinetix,147.53,214.33,54
+45,Orbit Webcam Lite 45,Electronics,Orbit,9.25,16.54,206
+46,Zenith Backpack Air 46,Accessories,Zenith,75.21,127.92,6
+47,Pulse DAC Amp Mini 47,Audio,Pulse,47.53,72.58,226
+48,Strata Wrist Rest Max 48,Accessories,Strata,172.3,364.34,124
+49,Pulse Smart Plug Max 49,Home,Pulse,190.04,306.14,167
+50,Lumina Thermostat Studio 50,Home,Lumina,58.04,90.76,228
+51,Orbit LED Strip Lite 51,Home,Orbit,148.59,208.1,161
+52,CoreTech Monitor Plus 52,Electronics,CoreTech,32.81,57.57,197
+53,Pulse Stand Pro 53,Office,Pulse,64.16,102.55,382
+54,Velo Bluetooth Speaker Mini 54,Audio,Velo,34.81,58.3,405
+55,Apex Bluetooth Speaker Plus 55,Audio,Apex,65.96,100.35,2
+56,Zenith Monitor Studio 56,Electronics,Zenith,150.07,319.29,188
+57,Strata Earbuds Ultra 57,Audio,Strata,200.72,465.57,423
+58,Zenith Headphones Pro 58,Electronics,Zenith,48.54,88.47,265
+59,Zenith Water Bottle Plus 59,Home,Zenith,121.55,241.82,102
+60,Apex LED Strip Ultra 60,Home,Apex,155.8,350.12,296
+61,Pulse Laptop Sleeve Ultra 61,Accessories,Pulse,209.88,503.43,72
+62,Strata Smart Plug Studio 62,Home,Strata,136.16,266.27,10
+63,Orbit Chair Max 63,Office,Orbit,59.85,136.05,316
+64,Pulse Wrist Rest Studio 64,Accessories,Pulse,139.48,320.09,257
+65,Strata DAC Amp Pro 65,Audio,Strata,73.91,159.66,378
+66,Velo Stand Plus 66,Office,Velo,214.87,382.48,172
+67,Apex Laptop Sleeve Plus 67,Accessories,Apex,90.93,122.15,427
+68,Zenith Monitor Arm Lite 68,Office,Zenith,152.37,193.23,210
+69,Nova Monitor Pro 69,Electronics,Nova,9.99,17.97,369
+70,Lumina Microphone Max 70,Audio,Lumina,91.01,165.5,50
+71,Zenith LED Strip Mini 71,Home,Zenith,193.15,331.92,48
+72,Pulse SSD Drive Studio 72,Electronics,Pulse,136.2,259.24,391
+73,Lumina Microphone Lite 73,Audio,Lumina,100.45,189.35,416
+74,Lumina Mouse Ultra 74,Electronics,Lumina,206.23,456.2,471
+75,CoreTech Coffee Mug Studio 75,Home,CoreTech,188.61,259.33,162
+76,Nova Headset Pro 76,Audio,Nova,74.28,112.09,11
+77,Orbit Stand Mini 77,Office,Orbit,122.08,263.93,489
+78,Orbit Whiteboard Studio 78,Office,Orbit,110.31,245.44,300
+79,Velo Headset Mini 79,Audio,Velo,140.92,337.37,123
+80,Kinetix Water Bottle Ultra 80,Home,Kinetix,76.83,173.16,381
+81,CoreTech Adapter Mini 81,Accessories,CoreTech,57.5,130.72,451
+82,Velo Headset Air 82,Audio,Velo,201.22,324.27,142
+83,Lumina USB-C Hub Air 83,Electronics,Lumina,203.63,348.6,384
+84,Nova Wrist Rest Lite 84,Accessories,Nova,186.31,290.33,393
+85,Apex Thermostat Plus 85,Home,Apex,215.31,419.26,250
+86,Orbit Water Bottle Max 86,Home,Orbit,165.17,384.78,316
+87,Nova Headphones Lite 87,Electronics,Nova,169.4,278.89,134
+88,Lumina Whiteboard Ultra 88,Office,Lumina,168.96,319.43,464
+89,Kinetix Water Bottle Plus 89,Home,Kinetix,108.33,172.33,491
+90,Orbit Laptop Sleeve Max 90,Accessories,Orbit,103.14,149.07,490
+91,Zenith DAC Amp Pro 91,Audio,Zenith,56.65,83.53,368
+92,Pulse Wrist Rest Ultra 92,Accessories,Pulse,143.64,189.12,21
+93,Orbit Laptop Sleeve Air 93,Accessories,Orbit,67.2,157.36,183
+94,CoreTech Whiteboard Mini 94,Office,CoreTech,60.43,103.54,222
+95,Nova Laptop Sleeve Max 95,Accessories,Nova,130.98,289.37,479
+96,Lumina Desk Lamp Mini 96,Office,Lumina,93.15,189.42,273
+97,Lumina Desk Lamp Pro 97,Office,Lumina,52.05,76.55,268
+98,Orbit Water Bottle Studio 98,Home,Orbit,180.45,261.97,73
+99,Orbit Smart Plug Ultra 99,Home,Orbit,190.02,414.96,396
+100,Orbit USB-C Hub Max 100,Electronics,Orbit,41.06,63.82,168
+101,Apex Backpack Plus 101,Accessories,Apex,6.61,15.2,45
+102,Strata Headphones Studio 102,Electronics,Strata,77.27,109.03,493
+103,Lumina Laptop Sleeve Max 103,Accessories,Lumina,176.46,358.1,95
+104,Strata Keyboard Ultra 104,Electronics,Strata,185.42,405.45,8
+105,Zenith Smart Plug Studio 105,Home,Zenith,34.74,52.82,38
+106,CoreTech Coffee Mug Pro 106,Home,CoreTech,171.48,268.82,226
+107,Zenith Thermostat Pro 107,Home,Zenith,29.88,70.49,51
+108,Zenith Coffee Mug Mini 108,Home,Zenith,88.86,138.11,421
+109,Zenith Earbuds Mini 109,Audio,Zenith,219.7,383.26,256
+110,CoreTech Thermostat Pro 110,Home,CoreTech,46.41,81.1,161
+111,Velo Monitor Arm Max 111,Office,Velo,38.1,58.71,1
+112,Nova Thermostat Studio 112,Home,Nova,95.9,205.43,239
+113,CoreTech Bluetooth Speaker Pro 113,Audio,CoreTech,138.23,295.48,75
+114,Strata Bluetooth Speaker Mini 114,Audio,Strata,205.57,346.4,489
+115,Strata Earbuds Pro 115,Audio,Strata,215.88,477.18,145
+116,Apex Earbuds Pro 116,Audio,Apex,19.97,29.86,237
+117,CoreTech Monitor Ultra 117,Electronics,CoreTech,34.67,43.51,9
+118,CoreTech SSD Drive Lite 118,Electronics,CoreTech,175.01,333.72,65
+119,Velo Cable Tray Lite 119,Office,Velo,63.19,151.23,103
+120,Apex Headphones Studio 120,Electronics,Apex,195.24,252.73,25
+121,Strata DAC Amp Pro 121,Audio,Strata,147.64,219.87,362
+122,Pulse Thermostat Mini 122,Home,Pulse,29.05,53.65,472
+123,CoreTech Thermostat Max 123,Home,CoreTech,183.99,401.36,492
+124,Apex Microphone Lite 124,Audio,Apex,42.92,58.04,132
+125,Nova Laptop Sleeve Mini 125,Accessories,Nova,96.05,163.72,394
+126,Lumina Soundbar Mini 126,Audio,Lumina,123.72,260.94,252
+127,Lumina Headphones Pro 127,Electronics,Lumina,112.66,188.96,22
+128,CoreTech Air Purifier Lite 128,Home,CoreTech,152.53,223.79,45
+129,CoreTech Headset Pro 129,Audio,CoreTech,145.33,214.34,273
+130,Nova Coffee Mug Air 130,Home,Nova,218.29,375.8,211
+131,Apex Headset Plus 131,Audio,Apex,219.88,396.08,4
+132,Strata Headset Plus 132,Audio,Strata,116.04,260.06,465
+133,Lumina Keyboard Pro 133,Electronics,Lumina,25.47,50.65,365
+134,Zenith Earbuds Pro 134,Audio,Zenith,161.49,330.08,251
+135,Velo Thermostat Max 135,Home,Velo,214.98,511.75,493
+136,Pulse Notebook Lite 136,Office,Pulse,73.44,126.58,485
+137,Kinetix Coffee Mug Studio 137,Home,Kinetix,104.16,178.52,486
+138,Nova Webcam Ultra 138,Electronics,Nova,96.33,222.7,129
+139,Lumina Notebook Plus 139,Office,Lumina,16.06,24.62,440
+140,Pulse Bluetooth Speaker Mini 140,Audio,Pulse,149.54,312.43,252
+141,CoreTech Screen Cleaner Max 141,Accessories,CoreTech,80.97,171.47,363
+142,Nova Monitor Arm Ultra 142,Office,Nova,174.3,237.48,429
+143,Lumina Desk Mat Max 143,Office,Lumina,183.91,328.92,81
+144,Lumina Soundbar Mini 144,Audio,Lumina,181.56,268.83,224
+145,Velo Screen Cleaner Max 145,Accessories,Velo,94.58,138.39,64
+146,Strata Laptop Sleeve Lite 146,Accessories,Strata,74.13,132.2,139
+147,Orbit Monitor Mini 147,Electronics,Orbit,166.0,262.75,206
+148,Orbit Whiteboard Max 148,Office,Orbit,177.3,383.94,427
+149,Nova Laptop Sleeve Ultra 149,Accessories,Nova,110.62,253.73,431
+150,Nova SSD Drive Air 150,Electronics,Nova,197.0,428.11,194
+151,Apex Backpack Plus 151,Accessories,Apex,35.94,55.92,164
+152,Orbit Cable Tray Plus 152,Office,Orbit,194.0,303.66,265
+153,Orbit Screen Cleaner Ultra 153,Accessories,Orbit,25.66,39.59,455
+154,Orbit Monitor Arm Max 154,Office,Orbit,38.01,53.42,488
+155,CoreTech Bluetooth Speaker Ultra 155,Audio,CoreTech,119.78,279.73,113
+156,Lumina LED Strip Air 156,Home,Lumina,19.52,33.43,93
+157,Strata Keyboard Air 157,Electronics,Strata,16.35,24.66,353
+158,Orbit Microphone Max 158,Audio,Orbit,5.11,11.36,150
+159,Nova Bluetooth Speaker Pro 159,Audio,Nova,98.81,168.87,99
+160,Lumina Air Purifier Plus 160,Home,Lumina,171.54,221.35,15
+161,Lumina Adapter Plus 161,Accessories,Lumina,12.49,17.94,201
+162,Zenith LED Strip Mini 162,Home,Zenith,145.24,288.32,195
+163,Zenith Bluetooth Speaker Lite 163,Audio,Zenith,181.97,391.3,281
+164,Pulse Microphone Plus 164,Audio,Pulse,41.12,61.37,100
+165,Nova Microphone Plus 165,Audio,Nova,36.58,84.32,357
+166,Zenith Screen Cleaner Air 166,Accessories,Zenith,190.07,423.6,340
+167,Strata Chair Studio 167,Office,Strata,181.97,405.0,231
+168,Pulse Monitor Ultra 168,Electronics,Pulse,120.87,182.73,90
+169,Nova Whiteboard Studio 169,Office,Nova,181.13,236.94,253
+170,Lumina Headphones Plus 170,Electronics,Lumina,24.94,56.05,337
+171,Velo Charger Lite 171,Electronics,Velo,89.81,143.85,186
+172,Kinetix Monitor Studio 172,Electronics,Kinetix,163.63,321.0,131
+173,Kinetix Air Purifier Pro 173,Home,Kinetix,60.35,128.18,253
+174,Nova Coffee Mug Pro 174,Home,Nova,166.75,233.04,177
+175,CoreTech Thermostat Studio 175,Home,CoreTech,113.4,243.58,200
+176,Apex Earbuds Air 176,Audio,Apex,166.31,387.38,174
+177,Lumina Air Purifier Max 177,Home,Lumina,104.91,219.01,151
+178,Nova Headphones Air 178,Electronics,Nova,84.1,147.8,358
+179,Apex Adapter Ultra 179,Accessories,Apex,52.13,117.72,230
+180,Apex Microphone Studio 180,Audio,Apex,49.8,92.46,233
+181,Pulse Wrist Rest Max 181,Accessories,Pulse,166.57,350.88,326
+182,Kinetix Headphones Lite 182,Electronics,Kinetix,30.57,67.06,180
+183,Velo Soundbar Mini 183,Audio,Velo,23.49,49.61,50
+184,Nova LED Strip Air 184,Home,Nova,42.9,67.83,426
+185,Lumina DAC Amp Pro 185,Audio,Lumina,42.7,59.16,27
+186,Strata Microphone Studio 186,Audio,Strata,181.97,277.34,285
+187,Orbit USB-C Hub Studio 187,Electronics,Orbit,90.68,165.79,132
+188,Zenith Monitor Arm Mini 188,Office,Zenith,217.93,399.04,106
+189,Pulse Notebook Ultra 189,Office,Pulse,34.5,66.24,20
+190,Zenith Desk Mat Pro 190,Office,Zenith,145.51,248.0,450
+191,Zenith Smart Plug Studio 191,Home,Zenith,101.48,218.68,214
+192,Lumina Air Purifier Lite 192,Home,Lumina,89.48,205.82,171
+193,Pulse Coffee Mug Max 193,Home,Pulse,193.14,296.23,370
+194,CoreTech Whiteboard Ultra 194,Office,CoreTech,214.75,450.33,19
+195,Strata Screen Cleaner Lite 195,Accessories,Strata,192.66,391.04,282
+196,CoreTech Charger Ultra 196,Electronics,CoreTech,46.34,85.8,247
+197,Zenith Monitor Arm Plus 197,Office,Zenith,52.47,76.96,276
+198,Orbit Charger Max 198,Electronics,Orbit,146.06,316.15,61
+199,Kinetix Desk Lamp Studio 199,Office,Kinetix,67.15,158.12,476
+200,Pulse Laptop Sleeve Max 200,Accessories,Pulse,162.97,339.0,119
+201,Orbit Notebook Ultra 201,Office,Orbit,126.78,292.3,339
+202,Nova Backpack Lite 202,Accessories,Nova,123.45,294.03,373
+203,Velo DAC Amp Ultra 203,Audio,Velo,183.14,303.07,171
+204,Apex LED Strip Lite 204,Home,Apex,157.76,312.99,65
+205,Nova Bluetooth Speaker Lite 205,Audio,Nova,10.71,19.22,148
+206,Orbit Whiteboard Plus 206,Office,Orbit,15.63,37.27,403
+207,Pulse Air Purifier Pro 207,Home,Pulse,134.34,182.42,453
+208,Apex Backpack Lite 208,Accessories,Apex,109.53,188.86,468
+209,CoreTech Cable Tray Studio 209,Office,CoreTech,60.94,137.53,113
+210,Zenith LED Strip Mini 210,Home,Zenith,95.01,149.8,303
+211,Orbit Stand Studio 211,Office,Orbit,167.95,362.09,75
+212,Pulse LED Strip Pro 212,Home,Pulse,182.72,308.83,355
+213,Pulse Air Purifier Mini 213,Home,Pulse,125.66,298.69,207
+214,Lumina DAC Amp Air 214,Audio,Lumina,87.85,199.07,356
+215,Strata Thermostat Air 215,Home,Strata,63.2,100.9,342
+216,Orbit Chair Studio 216,Office,Orbit,117.21,250.33,496
+217,Zenith Charger Air 217,Electronics,Zenith,72.67,118.99,244
+218,Lumina Webcam Ultra 218,Electronics,Lumina,126.28,245.91,170
+219,Kinetix Soundbar Pro 219,Audio,Kinetix,150.48,302.05,263
+220,CoreTech Phone Stand Air 220,Accessories,CoreTech,19.21,42.34,81
+221,Lumina Webcam Studio 221,Electronics,Lumina,5.23,6.68,55
+222,Lumina Soundbar Pro 222,Audio,Lumina,50.64,76.12,259
+223,Apex Air Purifier Ultra 223,Home,Apex,197.32,408.2,412
+224,Strata Stand Mini 224,Office,Strata,143.95,273.22,266
+225,Kinetix Smart Plug Pro 225,Home,Kinetix,41.97,76.38,390
+226,Kinetix Desk Mat Lite 226,Office,Kinetix,196.41,257.98,88
+227,Velo Laptop Sleeve Plus 227,Accessories,Velo,106.04,175.02,224
+228,Strata Headset Max 228,Audio,Strata,107.36,241.01,306
+229,Orbit Bluetooth Speaker Lite 229,Audio,Orbit,206.14,265.0,173
+230,Lumina Monitor Pro 230,Electronics,Lumina,17.79,30.35,7
+231,Orbit Bluetooth Speaker Lite 231,Audio,Orbit,51.26,119.79,36
+232,Pulse Screen Cleaner Mini 232,Accessories,Pulse,130.94,171.34,463
+233,Pulse SSD Drive Studio 233,Electronics,Pulse,47.03,99.33,302
+234,Zenith Thermostat Max 234,Home,Zenith,151.1,233.64,132
+235,Strata Headset Mini 235,Audio,Strata,51.03,114.64,129
+236,Strata LED Strip Mini 236,Home,Strata,26.32,55.48,19
+237,Velo Thermostat Plus 237,Home,Velo,49.5,112.29,472
+238,Pulse Microphone Studio 238,Audio,Pulse,95.89,143.67,54
+239,Apex Desk Lamp Plus 239,Office,Apex,42.87,79.78,379
+240,Pulse Water Bottle Max 240,Home,Pulse,33.96,72.88,120
+241,Zenith Monitor Ultra 241,Electronics,Zenith,189.96,291.12,167
+242,Zenith Microphone Ultra 242,Audio,Zenith,73.89,111.97,136
+243,Nova SSD Drive Lite 243,Electronics,Nova,82.56,105.78,412
+244,Velo Water Bottle Mini 244,Home,Velo,16.88,39.71,16
+245,Strata Water Bottle Mini 245,Home,Strata,81.83,169.1,176
+246,Kinetix Keyboard Pro 246,Electronics,Kinetix,61.93,122.68,139
+247,Velo Coffee Mug Plus 247,Home,Velo,136.25,286.89,136
+248,Pulse DAC Amp Max 248,Audio,Pulse,49.16,91.5,96
+249,CoreTech Thermostat Studio 249,Home,CoreTech,196.0,352.32,456
+250,Orbit USB-C Hub Ultra 250,Electronics,Orbit,204.88,362.02,189
+251,Velo Webcam Pro 251,Electronics,Velo,26.46,52.56,209
+252,Pulse Soundbar Pro 252,Audio,Pulse,28.09,41.62,192
+253,Velo Monitor Plus 253,Electronics,Velo,29.8,67.68,490
+254,CoreTech Desk Mat Ultra 254,Office,CoreTech,138.21,301.78,169
+255,Orbit Water Bottle Lite 255,Home,Orbit,31.22,51.58,170
+256,Apex Keyboard Air 256,Electronics,Apex,188.26,360.59,163
+257,Strata Coffee Mug Air 257,Home,Strata,167.17,236.07,163
+258,Nova SSD Drive Mini 258,Electronics,Nova,181.26,429.26,44
+259,Pulse Headphones Mini 259,Electronics,Pulse,118.1,270.25,302
+260,Pulse Earbuds Studio 260,Audio,Pulse,219.29,506.6,12
+261,Pulse Water Bottle Max 261,Home,Pulse,14.5,23.66,112
+262,CoreTech Webcam Pro 262,Electronics,CoreTech,91.27,131.84,101
+263,Strata Monitor Arm Pro 263,Office,Strata,74.65,111.49,145
+264,Zenith Backpack Studio 264,Accessories,Zenith,208.96,282.83,378
+265,Orbit Laptop Sleeve Ultra 265,Accessories,Orbit,129.03,179.11,299
+266,Lumina Bluetooth Speaker Mini 266,Audio,Lumina,178.33,237.54,495
+267,Lumina Earbuds Studio 267,Audio,Lumina,41.62,99.4,175
+268,Orbit Stand Ultra 268,Office,Orbit,215.41,287.61,464
+269,Zenith Water Bottle Air 269,Home,Zenith,112.21,157.37,22
+270,Velo Microphone Studio 270,Audio,Velo,111.14,244.66,252
+271,Lumina Desk Mat Studio 271,Office,Lumina,213.74,409.8,399
+272,CoreTech SSD Drive Air 272,Electronics,CoreTech,86.86,185.93,265
+273,Pulse Monitor Max 273,Electronics,Pulse,90.47,178.73,466
+274,Kinetix Laptop Sleeve Air 274,Accessories,Kinetix,130.72,296.02,157
+275,Lumina DAC Amp Studio 275,Audio,Lumina,32.53,64.55,16
+276,Nova Headset Pro 276,Audio,Nova,74.03,136.99,386
+277,Zenith Microphone Max 277,Audio,Zenith,46.54,96.32,34
+278,Pulse Air Purifier Studio 278,Home,Pulse,27.21,48.01,382
+279,Lumina SSD Drive Mini 279,Electronics,Lumina,191.22,315.13,366
+280,Velo Charger Max 280,Electronics,Velo,131.71,235.47,422
+281,Lumina Monitor Arm Pro 281,Office,Lumina,82.11,118.66,239
+282,Lumina Bluetooth Speaker Ultra 282,Audio,Lumina,92.86,201.14,447
+283,CoreTech Water Bottle Mini 283,Home,CoreTech,97.78,151.54,84
+284,Lumina Earbuds Max 284,Audio,Lumina,141.13,201.33,217
+285,Orbit DAC Amp Lite 285,Audio,Orbit,204.26,313.19,60
+286,Orbit Phone Stand Lite 286,Accessories,Orbit,205.55,455.99,383
+287,Nova USB-C Hub Pro 287,Electronics,Nova,89.17,145.32,357
+288,Apex Microphone Lite 288,Audio,Apex,75.79,154.53,403
+289,Lumina Earbuds Air 289,Audio,Lumina,101.97,227.89,382
+290,Orbit DAC Amp Mini 290,Audio,Orbit,127.11,170.25,154
+291,CoreTech Phone Stand Max 291,Accessories,CoreTech,104.29,222.11,34
+292,Orbit Whiteboard Ultra 292,Office,Orbit,146.63,235.17,464
+293,Strata Adapter Plus 293,Accessories,Strata,124.2,186.19,246
+294,Lumina Whiteboard Air 294,Office,Lumina,73.95,151.02,47
+295,Kinetix DAC Amp Max 295,Audio,Kinetix,79.33,182.16,463
+296,Velo Soundbar Air 296,Audio,Velo,86.4,137.31,497
+297,CoreTech Wrist Rest Air 297,Accessories,CoreTech,25.35,48.27,222
+298,Lumina DAC Amp Mini 298,Audio,Lumina,40.7,64.44,385
+299,Velo Chair Plus 299,Office,Velo,160.47,302.88,18
+300,Zenith Keyboard Air 300,Electronics,Zenith,88.66,174.23,46
+301,CoreTech Monitor Arm Air 301,Office,CoreTech,51.13,99.8,138
+302,Kinetix Backpack Lite 302,Accessories,Kinetix,125.97,247.79,328
+303,Kinetix Charger Pro 303,Electronics,Kinetix,167.44,235.31,66
+304,Velo Laptop Sleeve Plus 304,Accessories,Velo,60.35,123.57,17
+305,Velo Headset Plus 305,Audio,Velo,182.76,370.26,334
+306,Pulse Headphones Max 306,Electronics,Pulse,204.41,415.97,385
+307,CoreTech Notebook Ultra 307,Office,CoreTech,133.44,178.17,369
+308,Strata Soundbar Mini 308,Audio,Strata,148.82,262.5,399
+309,Velo Cable Tray Mini 309,Office,Velo,16.3,28.04,401
+310,Strata USB-C Hub Studio 310,Electronics,Strata,208.29,281.13,301
+311,Orbit Smart Plug Lite 311,Home,Orbit,89.38,134.58,259
+312,Lumina Smart Plug Pro 312,Home,Lumina,203.64,357.82,428
+313,Orbit Headphones Air 313,Electronics,Orbit,129.48,272.47,174
+314,Strata Cable Tray Plus 314,Office,Strata,5.99,9.12,48
+315,Strata Notebook Lite 315,Office,Strata,13.29,29.29,375
+316,Apex Thermostat Ultra 316,Home,Apex,151.29,284.07,137
+317,Pulse Coffee Mug Air 317,Home,Pulse,125.97,267.62,489
+318,Apex Coffee Mug Lite 318,Home,Apex,10.7,19.19,207
+319,Lumina Laptop Sleeve Ultra 319,Accessories,Lumina,164.84,300.68,425
+320,Orbit Smart Plug Plus 320,Home,Orbit,188.21,369.4,21
+321,Pulse Desk Mat Pro 321,Office,Pulse,111.73,258.9,329
+322,Apex Charger Pro 322,Electronics,Apex,105.14,190.89,224
+323,Zenith Air Purifier Studio 323,Home,Zenith,6.18,11.48,231
+324,Apex Wrist Rest Mini 324,Accessories,Apex,174.13,338.21,132
+325,Orbit Backpack Ultra 325,Accessories,Orbit,76.1,159.67,485
+326,Kinetix Notebook Max 326,Office,Kinetix,193.93,258.44,196
+327,Velo Notebook Lite 327,Office,Velo,85.21,157.05,425
+328,Apex USB-C Hub Pro 328,Electronics,Apex,126.49,228.17,212
+329,Orbit Charger Lite 329,Electronics,Orbit,63.12,145.8,24
+330,Apex Earbuds Plus 330,Audio,Apex,39.53,71.85,439
+331,Velo Microphone Pro 331,Audio,Velo,171.61,306.94,92
+332,Kinetix Notebook Max 332,Office,Kinetix,111.77,263.39,135
+333,Lumina Cable Tray Max 333,Office,Lumina,120.34,212.78,430
+334,CoreTech Screen Cleaner Air 334,Accessories,CoreTech,212.56,309.92,446
+335,Velo Bluetooth Speaker Plus 335,Audio,Velo,212.17,318.14,458
+336,Velo Wrist Rest Max 336,Accessories,Velo,188.96,256.88,212
+337,CoreTech Adapter Air 337,Accessories,CoreTech,45.34,56.7,378
+338,Velo Stand Air 338,Office,Velo,132.77,231.91,163
+339,Velo Whiteboard Max 339,Office,Velo,193.8,413.69,370
+340,Apex Phone Stand Max 340,Accessories,Apex,85.51,179.01,251
+341,CoreTech Water Bottle Lite 341,Home,CoreTech,26.74,34.41,25
+342,Nova Chair Pro 342,Office,Nova,179.36,341.77,208
+343,Kinetix Coffee Mug Pro 343,Home,Kinetix,108.58,154.99,233
+344,Strata Earbuds Pro 344,Audio,Strata,126.34,294.65,128
+345,Strata Backpack Studio 345,Accessories,Strata,216.16,311.8,187
+346,Apex Monitor Arm Pro 346,Office,Apex,135.55,267.12,251
+347,Pulse Screen Cleaner Max 347,Accessories,Pulse,96.37,156.62,24
+348,Velo Laptop Sleeve Plus 348,Accessories,Velo,84.55,168.07,75
+349,Velo Monitor Mini 349,Electronics,Velo,94.79,163.43,383
+350,CoreTech Webcam Pro 350,Electronics,CoreTech,30.46,64.68,175
+351,Velo DAC Amp Plus 351,Audio,Velo,175.87,266.49,304
+352,Zenith Webcam Lite 352,Electronics,Zenith,185.11,424.21,282
+353,CoreTech Cable Tray Ultra 353,Office,CoreTech,66.15,120.74,275
+354,CoreTech Bluetooth Speaker Air 354,Audio,CoreTech,70.32,149.04,206
+355,Velo Wrist Rest Plus 355,Accessories,Velo,192.98,429.8,241
+356,Orbit Wrist Rest Plus 356,Accessories,Orbit,10.15,24.35,411
+357,Strata SSD Drive Pro 357,Electronics,Strata,116.9,176.23,482
+358,Kinetix Adapter Studio 358,Accessories,Kinetix,104.69,165.4,128
+359,Nova USB-C Hub Plus 359,Electronics,Nova,153.38,235.9,334
+360,Pulse Coffee Mug Plus 360,Home,Pulse,40.13,62.29,484
+361,Velo Backpack Plus 361,Accessories,Velo,148.69,285.46,3
+362,Orbit Screen Cleaner Air 362,Accessories,Orbit,86.0,205.76,392
+363,CoreTech Desk Lamp Studio 363,Office,CoreTech,138.02,329.7,248
+364,Apex Adapter Air 364,Accessories,Apex,13.62,25.28,483
+365,Kinetix Keyboard Mini 365,Electronics,Kinetix,104.27,206.96,289
+366,Nova Soundbar Mini 366,Audio,Nova,117.28,262.59,419
+367,CoreTech Headset Air 367,Audio,CoreTech,51.08,118.65,83
+368,Pulse Cable Tray Air 368,Office,Pulse,35.02,51.99,71
+369,Nova SSD Drive Lite 369,Electronics,Nova,45.52,84.57,463
+370,Lumina Smart Plug Lite 370,Home,Lumina,78.99,174.39,263
+371,Pulse Monitor Arm Mini 371,Office,Pulse,25.81,41.26,279
+372,Zenith Coffee Mug Lite 372,Home,Zenith,208.67,366.38,84
+373,Pulse Soundbar Pro 373,Audio,Pulse,92.07,219.45,113
+374,Strata Desk Mat Pro 374,Office,Strata,178.93,426.36,409
+375,Strata Laptop Sleeve Plus 375,Accessories,Strata,214.5,491.64,151
+376,Strata Monitor Plus 376,Electronics,Strata,22.36,48.48,292
+377,Kinetix Coffee Mug Plus 377,Home,Kinetix,145.11,226.3,158
+378,CoreTech Coffee Mug Ultra 378,Home,CoreTech,192.35,311.41,131
+379,Orbit Chair Lite 379,Office,Orbit,141.36,265.67,83
+380,Zenith Monitor Arm Air 380,Office,Zenith,97.24,184.26,464
+381,Pulse Keyboard Max 381,Electronics,Pulse,97.68,178.88,470
+382,Lumina Laptop Sleeve Air 382,Accessories,Lumina,12.72,25.21,57
+383,Kinetix Screen Cleaner Ultra 383,Accessories,Kinetix,119.94,206.25,176
+384,CoreTech Monitor Arm Pro 384,Office,CoreTech,218.61,461.61,281
+385,Apex Monitor Lite 385,Electronics,Apex,211.12,344.88,191
+386,Velo Charger Studio 386,Electronics,Velo,13.69,22.32,360
+387,CoreTech USB-C Hub Plus 387,Electronics,CoreTech,156.75,218.87,130
+388,Zenith Backpack Plus 388,Accessories,Zenith,69.88,102.52,29
+389,Lumina Phone Stand Studio 389,Accessories,Lumina,199.14,443.7,168
+390,Zenith Monitor Mini 390,Electronics,Zenith,14.7,25.92,298
+391,Pulse LED Strip Air 391,Home,Pulse,206.21,311.8,90
+392,Pulse Headphones Ultra 392,Electronics,Pulse,185.06,392.93,407
+393,Nova Notebook Ultra 393,Office,Nova,30.26,57.1,6
+394,Lumina DAC Amp Pro 394,Audio,Lumina,17.86,22.76,33
+395,Apex Water Bottle Air 395,Home,Apex,184.46,297.68,254
+396,Lumina Phone Stand Max 396,Accessories,Lumina,38.49,55.95,256
+397,Strata Keyboard Studio 397,Electronics,Strata,120.0,240.51,147
+398,CoreTech Headphones Max 398,Electronics,CoreTech,201.89,316.22,129
+399,Nova Stand Max 399,Office,Nova,127.0,168.24,34
+400,Nova Desk Mat Ultra 400,Office,Nova,90.41,118.72,331
+401,Velo Backpack Mini 401,Accessories,Velo,100.68,193.2,189
+402,Nova Thermostat Studio 402,Home,Nova,18.57,23.68,59
+403,Strata Whiteboard Lite 403,Office,Strata,213.28,474.78,199
+404,Velo Phone Stand Max 404,Accessories,Velo,71.79,102.57,468
+405,CoreTech Headset Mini 405,Audio,CoreTech,45.71,89.02,130
+406,CoreTech Soundbar Max 406,Audio,CoreTech,66.5,117.13,447
+407,Orbit Soundbar Pro 407,Audio,Orbit,212.34,373.57,129
+408,Pulse Headphones Mini 408,Electronics,Pulse,25.27,33.67,92
+409,Lumina Adapter Ultra 409,Accessories,Lumina,191.47,416.1,130
+410,Lumina Webcam Pro 410,Electronics,Lumina,157.19,357.92,161
+411,Pulse SSD Drive Mini 411,Electronics,Pulse,183.45,231.64,60
+412,CoreTech Cable Tray Studio 412,Office,CoreTech,214.82,312.65,293
+413,Lumina Desk Lamp Pro 413,Office,Lumina,186.06,425.98,166
+414,Velo Webcam Mini 414,Electronics,Velo,207.83,391.12,359
+415,Orbit Keyboard Lite 415,Electronics,Orbit,32.29,45.93,245
+416,Strata Thermostat Max 416,Home,Strata,176.09,261.18,221
+417,CoreTech Adapter Ultra 417,Accessories,CoreTech,122.32,245.74,235
+418,CoreTech Headphones Max 418,Electronics,CoreTech,121.85,253.88,78
+419,Zenith Desk Mat Air 419,Office,Zenith,198.27,384.51,356
+420,Zenith Soundbar Plus 420,Audio,Zenith,213.94,501.93,52
+421,Kinetix Phone Stand Pro 421,Accessories,Kinetix,156.54,284.62,360
+422,Zenith LED Strip Ultra 422,Home,Zenith,108.83,173.62,499
+423,Lumina Air Purifier Pro 423,Home,Lumina,103.13,185.51,381
+424,Nova Microphone Max 424,Audio,Nova,88.06,146.5,227
+425,Kinetix Microphone Studio 425,Audio,Kinetix,82.74,124.78,157
+426,Nova USB-C Hub Lite 426,Electronics,Nova,89.17,116.18,436
+427,Kinetix Adapter Pro 427,Accessories,Kinetix,24.3,40.22,128
+428,Kinetix Laptop Sleeve Ultra 428,Accessories,Kinetix,21.65,44.77,241
+429,Pulse Mouse Lite 429,Electronics,Pulse,172.67,219.5,385
+430,Apex Air Purifier Studio 430,Home,Apex,100.91,177.1,461
+431,Lumina SSD Drive Air 431,Electronics,Lumina,205.1,408.27,460
+432,Velo Air Purifier Lite 432,Home,Velo,136.63,266.7,43
+433,Strata Backpack Max 433,Accessories,Strata,12.56,26.92,449
+434,Lumina Keyboard Max 434,Electronics,Lumina,38.87,84.82,57
+435,Orbit Bluetooth Speaker Lite 435,Audio,Orbit,49.25,101.87,292
+436,Apex Keyboard Max 436,Electronics,Apex,214.78,293.87,464
+437,Apex DAC Amp Lite 437,Audio,Apex,52.02,93.44,327
+438,Zenith Adapter Max 438,Accessories,Zenith,115.89,225.28,473
+439,CoreTech Keyboard Lite 439,Electronics,CoreTech,206.28,316.1,172
+440,Velo Monitor Arm Air 440,Office,Velo,215.1,279.4,157
+441,Kinetix Adapter Air 441,Accessories,Kinetix,55.82,84.13,163
+442,CoreTech Cable Tray Ultra 442,Office,CoreTech,15.56,27.59,177
+443,Nova SSD Drive Plus 443,Electronics,Nova,38.02,65.62,341
+444,Strata Microphone Ultra 444,Audio,Strata,18.62,27.06,226
+445,Lumina Earbuds Max 445,Audio,Lumina,46.95,103.2,368
+446,Nova Thermostat Air 446,Home,Nova,127.24,294.5,208
+447,Velo Chair Max 447,Office,Velo,201.18,298.06,153
+448,Apex Adapter Studio 448,Accessories,Apex,120.5,279.44,95
+449,Pulse Soundbar Max 449,Audio,Pulse,139.59,177.35,275
+450,Lumina Chair Lite 450,Office,Lumina,48.4,111.98,449
+451,Apex Backpack Max 451,Accessories,Apex,177.13,415.32,429
+452,Nova Laptop Sleeve Studio 452,Accessories,Nova,137.82,174.19,126
+453,Kinetix Soundbar Plus 453,Audio,Kinetix,190.79,405.9,238
+454,Pulse Headphones Air 454,Electronics,Pulse,209.0,494.44,352
+455,CoreTech Microphone Studio 455,Audio,CoreTech,79.8,182.88,306
+456,Orbit Earbuds Studio 456,Audio,Orbit,24.47,57.9,33
+457,Apex Charger Pro 457,Electronics,Apex,53.57,100.87,295
+458,Velo LED Strip Ultra 458,Home,Velo,99.14,132.84,19
+459,Orbit Laptop Sleeve Lite 459,Accessories,Orbit,208.32,463.98,58
+460,CoreTech Headphones Pro 460,Electronics,CoreTech,86.34,168.87,326
+461,Kinetix Smart Plug Lite 461,Home,Kinetix,170.72,334.09,51
+462,CoreTech Monitor Lite 462,Electronics,CoreTech,121.2,209.66,169
+463,Zenith Air Purifier Pro 463,Home,Zenith,44.3,84.51,294
+464,Orbit Bluetooth Speaker Lite 464,Audio,Orbit,73.96,105.51,327
+465,CoreTech Headphones Lite 465,Electronics,CoreTech,145.44,305.53,222
+466,CoreTech Screen Cleaner Studio 466,Accessories,CoreTech,149.66,199.99,47
+467,Pulse USB-C Hub Plus 467,Electronics,Pulse,98.47,205.73,399
+468,Lumina Headset Lite 468,Audio,Lumina,54.16,120.58,474
+469,Kinetix Mouse Air 469,Electronics,Kinetix,160.21,287.31,444
+470,Nova Laptop Sleeve Ultra 470,Accessories,Nova,41.31,75.86,374
+471,Apex Thermostat Pro 471,Home,Apex,206.38,332.07,201
+472,Pulse Backpack Plus 472,Accessories,Pulse,45.4,107.37,438
+473,Velo Microphone Max 473,Audio,Velo,28.07,58.75,244
+474,Lumina Microphone Plus 474,Audio,Lumina,111.99,187.51,68
+475,CoreTech Air Purifier Air 475,Home,CoreTech,116.7,169.34,425
+476,Nova Air Purifier Lite 476,Home,Nova,114.26,171.68,160
+477,Nova Wrist Rest Pro 477,Accessories,Nova,98.88,176.35,469
+478,Orbit Charger Ultra 478,Electronics,Orbit,218.89,510.88,184
+479,Nova Coffee Mug Air 479,Home,Nova,109.55,229.43,434
+480,Lumina SSD Drive Lite 480,Electronics,Lumina,107.76,161.37,268
+481,Nova Desk Mat Studio 481,Office,Nova,95.68,214.18,233
+482,Apex Phone Stand Pro 482,Accessories,Apex,19.37,32.64,148
+483,Nova Whiteboard Pro 483,Office,Nova,132.49,295.38,417
+484,Kinetix Thermostat Plus 484,Home,Kinetix,54.01,82.52,30
+485,Apex Microphone Ultra 485,Audio,Apex,142.09,278.7,234
+486,Orbit Chair Plus 486,Office,Orbit,15.93,36.89,184
+487,Zenith Monitor Arm Studio 487,Office,Zenith,216.0,334.06,271
+488,Strata Earbuds Studio 488,Audio,Strata,105.84,216.64,127
+489,CoreTech Water Bottle Air 489,Home,CoreTech,197.8,471.83,332
+490,Orbit Thermostat Lite 490,Home,Orbit,107.25,152.64,192
+491,CoreTech Wrist Rest Mini 491,Accessories,CoreTech,17.97,24.29,94
+492,Kinetix Screen Cleaner Pro 492,Accessories,Kinetix,181.78,368.16,98
+493,Strata Air Purifier Pro 493,Home,Strata,144.36,236.85,348
+494,Pulse LED Strip Plus 494,Home,Pulse,173.08,230.53,130
+495,Apex Cable Tray Mini 495,Office,Apex,97.06,174.38,153
+496,Pulse Headset Lite 496,Audio,Pulse,142.16,300.93,313
+497,Velo SSD Drive Plus 497,Electronics,Velo,189.09,298.36,164
+498,Orbit Desk Mat Mini 498,Office,Orbit,140.68,230.05,194
+499,Pulse Laptop Sleeve Plus 499,Accessories,Pulse,79.75,177.25,122
+500,Strata Bluetooth Speaker Air 500,Audio,Strata,147.44,272.48,172
